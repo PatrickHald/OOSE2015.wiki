@@ -22,7 +22,13 @@ elements folder containes 3 java classes: Element, Enemy and Player
 Element
 Element inherited from LevelPbject. The Element class declared sprites, moveAnimation, facing, so all objects will to be right by default, moving =false, sccelerationSpeed=1, decelerationSpeed=1 and maxSpeed =1.
 In setMovingAnimation it makes the animations for the moving objects e.g. enemy and player
+and is making the image flipped when the objects go to the left. It is also in the element class the objects movements are declared before stopping, so they dont stop as hard as they could have. the players jump function are also declared and sat here by minus the y axis. In the bottom off the class is there the render function which draws the animations and are putting offsets on the y and x axis, meaning it is making the screen scroll along the map with the player in the center.
 
+Player
+the Player class inherited from Element class. in the player it fist sets a sprite as default image for the player, after that 3 other images are put into a loop which activates when the keyboard is activated. some  variables as maximumSpeed, maximunFallSpeen, accelerationSpeed, decelerationSpeed are declared in element.
 
+Enemy
+the enemy class also inherited from from element class. it is a lot like the player class, exept the enemy in the game never stands still, so there is no default image, only the animation with 3 images
 
-### header 3 
+### Made by:
+Dina Madsen Smed,  Patrick Lehmann Hald and Theis Berthelsen
