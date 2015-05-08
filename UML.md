@@ -7,3 +7,7 @@ UML (version 1.0)
 UML (version 1.1)
 
 ![Imgur](http://i.imgur.com/KqAQqaA.png)
+
+UML (final version)
+
+![Imgur](http://i.imgur.com/1JOrdmT.png)
