@@ -1,7 +1,7 @@
 #Mario
 In the original Mario game you have to go from the start of the game field to the end game field, and in the end free the princess. While doing so you collect coins and have to avoid getting killed by mushrooms, turtles and carnivorous flowers and other enemies.
 
-In our Mario game you have to go to the mystery box to win, but at the same time you have to avoid being killed by the Goombas walking around. You are not able to kill them by jumping on them like in the original Mario game.
+In our Mario game you have to go to the mystery star to win, but at the same time you have to avoid being killed by the enemies the Goombas who are walking around. You are not able to kill the Goombasa by jumping on them like in the original Mario game, so you have to jump over them.
 You control Mario either with the AD buttons or with the left and right arrow buttons and use the space button to jump.  
 
 ## Structure
