@@ -15,29 +15,34 @@ We use the SimpleSlick2D library in eclipse. Our main class lies in the game fol
 In State folder there are only one class file called LevelState.
 
 LevelState
+
 In LavelState class imports from a lot of the other classes, so that it is able to draw the player, the enemies, the objective at their start positions. We also draw the background image and the tiles which is the ground our player walks around on. It is also in LevelSate the Game Over image and Win image are drawn if their boolean becomes true, which it does every time you go into an Goomba - Game Over, or a Objective - Win image. 
 
 elements folder containes 3 java classes: Element, Enemy and Player
 
 Element
+
 Element inherited from LevelPbject. The Element class declared sprites, moveAnimation, facing, so all objects will to be right by default, moving =false, sccelerationSpeed=1, decelerationSpeed=1 and maxSpeed =1.
 In setMovingAnimation it makes the animations for the moving objects e.g. enemy and player
 and is making the image flipped when the objects go to the left. It is also in the element class the objects movements are declared before stopping, so they dont stop as hard as they could have. the players jump function are also declared and sat here by minus the y axis. In the bottom off the class is there the render function which draws the animations and are putting offsets on the y and x axis, meaning it is making the screen scroll along the map with the player in the center.
 
 Player
-the Player class inherited from Element class. in the player it fist sets a sprite as default image for the player, after that 3 other images are put into a loop which activates when the keyboard is activated. Variables as maximumSpeed, maximunFallSpeen, accelerationSpeed, decelerationSpeed are declared in element.
-Bounding XX?
+
+the Player class inherited from Element class. in the player it fist sets a sprite as default image for the player, after that 3 other images are put into a loop which activates when the keyboard is activated. Variables as maximumSpeed, maximunFallSpeen, accelerationSpeed, decelerationSpeed are declared in element. Bounding XX
+are implemented
+
 
 Enemy
+
 the enemy class also inherited from from element class. it is a lot like the player class, exept the enemy in the game never stands still, so there is no default image, only the animation with 3 images. Variables as maximumSpeed, maximunFallSpeen, accelerationSpeed, decelerationSpeed are also declared in element.
-Bounding XX?
+Bounding XX 
+
 That was the last class in the element folder, so we go back and go into the Physics folder which has 3 classes, a BoundingShape class, a Physics class and a AABoundingRect class.
 
 Physics
+
 Here we make the collision which we put on the different objects in our game. We also make a boolean for when player collide with either star or with enemy, depending on which it is, a different image will spawn on the screen either game over screen or win screen.
 
-
-Then we go back to the 
 
 ### Made by:
 Dina Madsen Smed,  Patrick Lehmann Hald and Theis Berthelsen
